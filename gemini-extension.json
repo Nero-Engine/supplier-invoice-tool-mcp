@@ -1,0 +1,12 @@
+{
+  "name": "supplier-invoice-tool",
+  "version": "0.1.1",
+  "description": "Supplier invoices to draft Xero bills per job, for UK trades' AI assistants (test mode)",
+  "mcpServers": {
+    "supplier-invoice-tool": {
+      "httpUrl": "https://supplier-invoice-tool.nerolabs.workers.dev/mcp",
+      "timeout": 30000
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}

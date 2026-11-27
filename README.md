@@ -33,6 +33,7 @@ Every tool carries a plain title and the read-only, destructive and open-world h
 ## Connect
 
 - **Claude Code:** `claude mcp add --transport http supplier-invoice-tool https://supplier-invoice-tool.nerolabs.workers.dev/mcp --header "Authorization: Bearer <key>"`
+- **Gemini CLI:** `gemini extensions install https://github.com/Nero-Engine/supplier-invoice-tool-mcp`
 - **Cursor, VS Code and others:**
 
 ```json
