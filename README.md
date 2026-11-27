@@ -1,5 +1,7 @@
 # Supplier Invoice Tool
 
+[![Supplier Invoice Tool MCP connector](https://glama.ai/mcp/connectors/io.github.Nero-Engine/supplier-invoice-tool/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Nero-Engine/supplier-invoice-tool)
+
 Turns a UK trade business's supplier invoices (CEF, Edmundson, Screwfix, Toolstation and others) into one draft Xero bill per supplier per month, one line per job, with the originals kept and price rises flagged.
 
 **Endpoint:** `https://supplier-invoice-tool.nerolabs.workers.dev/mcp` (MCP, Streamable HTTP)
@@ -33,6 +35,7 @@ Every tool carries a plain title and the read-only, destructive and open-world h
 ## Connect
 
 - **Claude Code:** `claude mcp add --transport http supplier-invoice-tool https://supplier-invoice-tool.nerolabs.workers.dev/mcp --header "Authorization: Bearer <key>"`
+- **Cline:** add `"supplier-invoice-tool": { "type": "streamableHttp", "url": "https://supplier-invoice-tool.nerolabs.workers.dev/mcp" }` under `mcpServers` in cline_mcp_settings.json (see llms-install.md).
 - **Gemini CLI:** `gemini extensions install https://github.com/Nero-Engine/supplier-invoice-tool-mcp`
 - **Cursor, VS Code and others:**
 
